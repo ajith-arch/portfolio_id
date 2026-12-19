@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      AI Readiness Assessment | Adobe Enterprise AI Enablement Academy
+    </title>
+    <link rel="stylesheet" href="shared/tokens.css" />
+    <link rel="stylesheet" href="shared/system.css" />
+    <link rel="stylesheet" href="shared/learning.css" />
+    <link rel="stylesheet" href="shared/preview.css" />
+    <link rel="stylesheet" href="screens/readiness.css" />
+    <script defer src="shared/data.js?v=27"></script>
+    <script defer src="shared/catalog.js?v=27"></script>
+    <script defer src="shared/store.js?v=27"></script>
+    <script defer src="shared/components.js?v=27"></script>
+    <script defer src="shared/navigation.js?v=27"></script>
+    <script defer src="shared/academy.js?v=27"></script>
+    <script defer src="shared/preview.js?v=27"></script>
+    <script defer src="screens/readiness.js?v=27"></script>
+  <link rel="stylesheet" href="screens/assessment.css">  <link rel="stylesheet" href="shared/spectrum.css?v=1">
+    <script defer src="shared/spectrum.js?v=27"></script>
+  </head>
+  <body>
+    <a class="skip" href="#assessment">Skip to assessment</a>
+    <main id="assessment" tabindex="-1">
+      <a href="home.html" class="back" data-icon="chevron-left"
+        >Back to Home</a
+      >
+      <h1>AI Readiness Assessment</h1>
+      <p class="subtitle">
+        Find out where your AI skills are strongest and what to practice next.
+      </p>
+      <section class="banner">
+        <strong>AI READINESS ASSESSMENT</strong>
+        <h2>
+          Discover your strengths. <br />Get a personal learning plan.
+        </h2>
+        <div class="benefits">
+          <span data-icon="target">Evaluate<br />current skills</span>
+          <span data-icon="chart-no-axes-column">Identify<br />skill gaps</span>
+          <span data-icon="sparkles">Get a tailored<br />learning pathway</span>
+        </div>
+        <div class="glass" aria-hidden="true" data-icon="sparkles"></div>
+      </section>
+      <div class="panels">
+        <section class="card details">
+          <h2>Assessment Details</h2>
+          <div data-icon="clock-3">
+            <p><b>Estimated time</b>15–20 minutes</p>
+          </div>
+          <div data-icon="list">
+            <p><b>Format</b>12 multiple-choice questions based on workplace scenarios</p>
+          </div>
+          <div data-icon="layout-dashboard">
+            <p>
+              <b>Areas assessed</b>AI fundamentals, responsible AI, creative
+              workflows, and workplace prompting
+            </p>
+          </div>
+          <div data-icon="award">
+            <p>
+              <b>Outcome</b>Your AI readiness score and a personalized learning
+              pathway
+            </p>
+          </div>
+          <button data-action="start" class="primary link" id="start">
+            Start Assessment
+          </button>
+        </section>
+        <section class="card journey">
+          <h2>Your Assessment Journey</h2>
+          <div id="journey"></div>
+          <div class="prep">
+            <svg viewBox="0 0 210 170" aria-hidden="true">
+              <defs>
+                <linearGradient id="blob" x2=".4" y2="1">
+                  <stop stop-color="#fbd2ff" />
+                  <stop offset="1" stop-color="#ffa0ed" />
+                </linearGradient>
+              </defs>
+              <path
+                fill="url(#blob)"
+                d="M12 120Q-5 84 50 59T147 57Q225 99 191 136T72 147Q28 148 12 120"
+              />
+              <g
+                transform="rotate(-3 105 90)"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <rect
+                  x="50"
+                  y="24"
+                  width="108"
+                  height="132"
+                  rx="7"
+                  fill="#fff"
+                  stroke="#7845df"
+                  stroke-width="7"
+                />
+                <path
+                  d="M79 32V17H94a11 11 0 0 1 22 0h15v15Z"
+                  fill="#eee6ff"
+                  stroke="#7543dc"
+                  stroke-width="3"
+                />
+                <circle
+                  cx="105"
+                  cy="16"
+                  r="3"
+                  stroke="#7043df"
+                  fill="white"
+                  stroke-width="2"
+                />
+                <g id="tick" fill="none" stroke-width="2.5" stroke="#6930d8">
+                  <path d="M81 53H68V68H83V59M73 59l4 4 11-12" />
+                  <path d="M96 59h44" stroke="#b9b8cc" stroke-width="3" />
+                </g>
+                <use href="#tick" y="31" />
+                <use href="#tick" y="62" />
+              </g>
+              <path
+                fill="#b76dff"
+                d="M178 39l3 6 6 3-6 3-3 6-3-6-6-3 6-3ZM138 4l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"
+              />
+            </svg>
+            <div>
+              <h2>Before you begin</h2>
+              <p data-icon="check">Find a quiet space to focus</p>
+              <p data-icon="check">Set aside 15–20 minutes without interruptions</p>
+              <p data-icon="check">
+                Choose the answer that reflects how you work today
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="card history" data-icon="lightbulb">
+        <div>
+          <h2>Retake the assessment anytime</h2>
+          <p>
+            Compare your results over time and get updated course recommendations.
+          </p>
+        </div>
+        <button class="link" data-action="history">Assessment History</button>
+      </section>
+    </main>
+  </body>
+</html>

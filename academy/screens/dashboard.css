@@ -1,0 +1,504 @@
+h1 {
+  font-size: 36px;
+  line-height: 1.12;
+  letter-spacing: -0.9px;
+}
+.intro {
+  font-size: 19px;
+  margin: 3px 0 16px;
+  color: #3a3d44;
+}
+.grid {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: minmax(0, 1fr) 318px;
+}
+.hero {
+  background: #ffd5df url(../assets/art/hero.png) center 22% / cover no-repeat;
+  border: none;
+  padding: 26px 32px;
+  color: #17151b;
+}
+.hero strong {
+  font-size: 14px;
+  letter-spacing: 0.65px;
+}
+.hero h2 {
+  font-size: clamp(26px, 2.2vw, 36px);
+  margin: 6px 0 12px;
+  letter-spacing: -0.75px;
+}
+#progress {
+  width: min(52%, 390px);
+  font-weight: 550;
+}
+.readiness {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.score,
+.score strong,
+.heading,
+.row {
+  display: flex;
+  align-items: center;
+}
+.score {
+  justify-content: space-around;
+  gap: 12px;
+  margin: 10px 0;
+}
+.score strong {
+  color: var(--success);
+  gap: 6px;
+  font-size: 18px;
+}
+.score small {
+  display: block;
+  margin-top: 5px;
+  color: var(--success);
+  font-size: 14px;
+}
+.ring {
+  padding: 13px;
+  background: conic-gradient(var(--red) var(--value), var(--track) 0);
+  border-radius: 50%;
+}
+.ring b {
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 50%;
+  width: 94px;
+  height: 94px;
+  font-size: 32px;
+}
+#metrics,
+#courses,
+#steps {
+  display: grid;
+  gap: 16px;
+}
+#metrics {
+  grid-column: 1/-1;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+.metric {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 20px;
+  text-align: left;
+  justify-content: flex-start;
+  font-weight: 550;
+}
+.metric > i {
+  font-size: 29px;
+  color: var(--red);
+}
+.metric b {
+  font-size: 29px;
+  display: block;
+  line-height: 1.18;
+}
+.metric small {
+  font-size: 14px;
+  color: var(--success);
+  font-weight: 650;
+}
+.metric span:last-child {
+  margin-left: auto;
+  text-align: right;
+}
+.metric svg {
+  display: block;
+  width: 88px;
+  margin-bottom: 3px;
+}
+.heading,
+.row {
+  justify-content: space-between;
+  gap: 8px;
+}
+#learning .heading {
+  margin-bottom: 10px;
+}
+#learning h2 {
+  font-size: 25px;
+}
+#courses {
+  grid-template-columns: repeat(3, 1fr);
+}
+.course {
+  display: block;
+  text-align: left;
+  padding: 0;
+  overflow: hidden;
+}
+.course:hover,
+.metric:hover {
+  border-color: #a8b8cf;
+  box-shadow: 0 4px 14px #142c5117;
+}
+.art {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  isolation: isolate;
+  height: clamp(110px, 8.4vw, 150px);
+  padding: 11px;
+  overflow: hidden;
+}
+.art:before {
+  background-position: center var(--y);
+}
+.art small,
+.art i {
+  background: #fffffff2;
+  border-radius: 24px;
+  padding: 4px 11px;
+  align-self: flex-start;
+  font-weight: 650;
+  color: var(--text);
+  box-shadow: 0 1px 5px #0002;
+}
+.art i {
+  align-self: flex-end;
+  width: 30px;
+  height: 30px;
+  background: white;
+  mask-size: 17px;
+  filter: drop-shadow(1px 1px 3px black);
+}
+.art em {
+  display: flex;
+  align-self: flex-end;
+  background: #0008;
+  border: 1px solid #fffa;
+  border-radius: 50%;
+}
+.copy {
+  display: block;
+  padding: 12px 14px 15px;
+}
+.copy b {
+  display: block;
+  font-size: 18px;
+  letter-spacing: -0.25px;
+}
+.copy small,
+.row small,
+#steps small {
+  font-size: 14px;
+  color: var(--secondary);
+  display: block;
+  margin-top: 2px;
+}
+.copy .bar {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.copy progress {
+  height: 6px;
+}
+#activities {
+  padding: 14px 17px;
+  display: flex;
+  flex-direction: column;
+}
+#activities h2 {
+  font-size: 19px;
+}
+#activities .link {
+  font-size: 14px;
+}
+#events {
+  flex: 1;
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+}
+#steps {
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 20px;
+  gap: 0;
+}
+#steps button {
+  flex-direction: column;
+  position: relative;
+  gap: 2px;
+  font-weight: 650;
+}
+#steps button + button:before {
+  content: "";
+  position: absolute;
+  background: var(--track);
+  height: 3px;
+  top: 18px;
+  right: 50%;
+  width: 100%;
+}
+#steps em {
+  display: grid;
+  place-items: center;
+  border: 1px solid #858a97;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background: white;
+  z-index: 1;
+  margin-bottom: 6px;
+}
+#steps .active em,
+#steps .done em,
+#steps .done + button:before {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+#steps small {
+  font-weight: 500;
+}
+#steps .active small {
+  color: var(--link);
+}
+#steps .done small {
+  color: var(--success);
+}
+.resources h2 {
+  margin-bottom: 6px;
+}
+.resources .row {
+  font-weight: 600;
+  font-size: 15px;
+  padding: 9px 0;
+}
+@media (max-width: 1260px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+  .metric {
+    padding: 16px 12px;
+    gap: 9px;
+  }
+  .metric svg {
+    width: 62px;
+  }
+  .hero {
+    padding: 24px;
+    background-position: 65% 20%;
+  }
+  .hero h2 {
+    max-width: 60%;
+  }
+  #courses {
+    gap: 12px;
+  }
+  .copy {
+    padding: 12px;
+  }
+}
+@media (max-width: 920px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  #metrics {
+    grid-row: 2;
+  }
+  #learning {
+    grid-row: 3;
+  }
+  .score {
+    justify-content: center;
+    gap: 32px;
+  }
+  .metric svg {
+    width: 45px;
+  }
+  .metric > i {
+    font-size: 21px;
+  }
+  .metric {
+    font-size: 14px;
+  }
+}
+@media (max-width: 740px) {
+  h1 {
+    font-size: 30px;
+  }
+  .intro {
+    font-size: 16px;
+  }
+  #metrics {
+    gap: 8px;
+  }
+  .metric {
+    display: block;
+    padding: 12px 8px;
+  }
+  .metric > i,
+  .metric svg {
+    display: none;
+  }
+  .metric b {
+    font-size: 23px;
+  }
+  .hero {
+    padding: 20px;
+    background-image:
+      linear-gradient(90deg, #ffdfec 0%, #ffd9ebcc 39%, transparent 72%),
+      url(../assets/art/hero.png);
+    background-position: 72% top;
+  }
+  .hero h2 {
+    font-size: 24px;
+  }
+  .hero strong {
+    font-size: 12px;
+  }
+  #progress {
+    width: 65%;
+  }
+  #courses {
+    grid-template-columns: 1fr;
+  }
+  .art {
+    height: auto;
+    aspect-ratio: 3;
+  }
+  #steps {
+    display: block;
+    margin-top: 12px;
+  }
+  #steps button {
+    width: 100%;
+    flex-direction: row;
+    justify-content: start;
+    gap: 12px;
+    padding: 4px;
+  }
+  #steps button + button:before {
+    display: none;
+  }
+  #steps small {
+    margin-left: auto;
+  }
+  #steps em {
+    margin: 0;
+  }
+  #learning h2 {
+    font-size: 21px;
+  }
+  .link {
+    font-size: 14px;
+  }
+}
+@media (max-width: 530px) {
+  .hero {
+    background-position: 76% top;
+    background-image:
+      linear-gradient(90deg, #ffdaee 10%, #ffd6eae6 49%, transparent 90%),
+      url(../assets/art/hero.png);
+  }
+  .hero h2 {
+    max-width: 70%;
+  }
+  #progress {
+    width: 80%;
+  }
+  .metric {
+    font-size: 13px;
+  }
+  .metric small {
+    font-size: 12px;
+  }
+  #learning .heading {
+    flex-wrap: wrap;
+  }
+}
+#quiz fieldset {
+  border: 0;
+  margin: 16px 0;
+  padding: 0;
+}
+#quiz legend {
+  font-weight: 650;
+}
+#quiz label {
+  display: block;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.cancel {
+  margin-left: 16px;
+}
+.resources .tile {
+  height: 24px;
+  width: 24px;
+  background: none !important;
+  color: var(--link) !important;
+}
+@media (min-width: 921px) {
+  .hero {
+    padding-block: 23px;
+  }
+  .metric {
+    padding-block: 15px;
+  }
+  .resources .row {
+    padding-block: 7px;
+  }
+}
+@media (max-width: 740px) {
+  .metric {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .metric span:last-child {
+    margin: 0;
+  }
+  .metric span:first-of-type {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .metric b {
+    margin-top: 4px;
+  }
+}
+@media (max-width: 530px) {
+  #progress {
+    width: 66%;
+  }
+  .hero {
+    padding: 18px;
+  }
+}
+.course {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 0;
+}
+.art.strip {
+  padding: 0;
+  flex: none;
+}
+.art small,
+.art em {
+  margin: 11px;
+}
+.copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.copy small {
+  margin-bottom: auto;
+}

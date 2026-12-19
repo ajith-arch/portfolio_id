@@ -1,0 +1,596 @@
+/* Light desktop theme. Component spacing is independent of page gutters. */
+:root {
+  --header: 68px;
+  --sidebar: 216px;
+  --gap: 24px;
+  --radius: 10px;
+  --surface: #fff;
+  --canvas: #f8f8f8;
+  --text: #222;
+  --secondary: #505050;
+  --border: #dedede;
+  --track: #e6e6e6;
+  --link: #075aba;
+  --accent: #0265dc;
+  --accent-hover: #0054b6;
+  --shadow: 0 1px 3px #00000008;
+  --gutter: clamp(24px, 2.4vw, 40px);
+  --control: 40px;
+  --focus: #1473e6;
+  --nav-selected: #ebebeb;
+}
+body {
+  color: var(--text);
+  background: var(--canvas);
+  font-variant-numeric: lining-nums;
+}
+body header {
+  padding: 0 26px;
+  gap: 18px;
+  background: white;
+  height: var(--header);
+  box-shadow: none;
+  border-bottom: 1px solid var(--border);
+}
+body header .brand {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  letter-spacing: -0.7px;
+  font-size: 24px;
+  color: var(--red);
+}
+header .brand svg {
+  width: 31px;
+  height: 28px;
+}
+body header .academy {
+  display: block;
+  color: var(--text);
+  border-left: 1px solid #ccc;
+  padding: 0 0 0 18px;
+  margin: 0;
+  font-weight: 680;
+  font-size: 20px;
+  letter-spacing: -0.35px;
+  line-height: 1.25;
+  max-width: none;
+}
+body header form[role="search"] {
+  width: min(35vw, 530px);
+  margin: auto;
+}
+body header input[type="search"] {
+  font-size: 16px;
+  height: 40px;
+  background: #fafafa;
+  border: 1px solid #bbb;
+  border-radius: 24px;
+  padding-left: 42px;
+}
+body header form[role="search"] > span {
+  top: 50%;
+  transform: translateY(-50%);
+  left: 15px;
+  display: flex;
+  color: #444;
+}
+body header input:focus {
+  border-color: var(--focus);
+  background: white;
+}
+body header :is(.apps, .notice, #menu) {
+  font-size: 17px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 6px;
+  color: var(--text);
+  margin: 0;
+}
+body header .apps {
+  display: flex;
+}
+body header .notice sup {
+  width: 10px;
+  height: 10px;
+  border: 1px solid white;
+  background: var(--red);
+  top: 3px;
+  right: 4px;
+  font-size: 0;
+  padding: 0;
+  min-width: 0;
+}
+body header .profile {
+  padding: 0 0 0 18px;
+  border-left: 1px solid var(--border);
+  font-size: 16px;
+  gap: 9px;
+  font-weight: 600;
+}
+body header .portrait {
+  display: grid;
+  place-items: center;
+  background: #5740ac;
+  color: white;
+  letter-spacing: 0.25px;
+  font-size: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+body header .employee {
+  display: inline;
+}
+body header .profile i {
+  display: inline-block;
+  font-size: 11px;
+}
+body header button:hover {
+  background: #f3f3f3;
+}
+body #side {
+  background: white;
+  border-right: 1px solid var(--border);
+  padding: 24px 12px 16px;
+  gap: 18px;
+}
+body #side nav {
+  display: grid;
+  gap: 4px;
+}
+body #side button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 13px;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 12px;
+  min-height: 42px;
+  border: 0;
+  margin: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #363636;
+  box-shadow: none;
+  line-height: 1.3;
+  text-align: left;
+}
+body #side button i {
+  width: 18px;
+  height: 18px;
+  color: #4b4b4b;
+}
+body #side nav button[aria-current] {
+  font-weight: 680;
+  color: #111;
+  background: var(--nav-selected);
+}
+body #side nav button[aria-current] i {
+  color: #111;
+}
+body #side button:hover {
+  background: #f1f1f1;
+  color: black;
+}
+body #side button[data-dest="manager"] {
+  margin-top: 20px;
+  position: relative;
+}
+body #side button[data-dest="manager"]:before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  height: 1px;
+  background: var(--border);
+  left: 12px;
+  right: 12px;
+}
+body #side small {
+  font-size: 11px;
+  color: #5a5a5a;
+  margin-left: auto;
+}
+body #side > button {
+  margin-top: auto;
+  font-size: 15px;
+}
+body main {
+  padding: calc(var(--header) + 28px) var(--gutter) 40px;
+  margin-left: var(--sidebar);
+}
+body main h1 {
+  font-size: clamp(30px, 2.45vw, 38px);
+  font-weight: 720;
+  letter-spacing: -0.75px;
+  line-height: 1.15;
+}
+body main :is(.subtitle, .welcome, .lesson > .sub),
+body main > .sub {
+  font-size: 18px;
+  line-height: 1.45;
+  font-style: normal;
+  color: var(--secondary);
+}
+body main .back {
+  color: var(--link);
+  font-size: 15px;
+  font-weight: 600;
+}
+body main :is(.box, .card, .featured, .banner, .hero) {
+  border-radius: var(--radius);
+}
+body main :is(.box, .card):not(.hero) {
+  border-color: var(--border);
+  box-shadow: var(--shadow);
+}
+body main :is(.card, .box) > h2 {
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+body :is(button, a).primary,
+body #submit,
+body #retry,
+body .recap .primary,
+body #practice button {
+  background: var(--accent);
+  border-color: transparent;
+  color: white;
+  border-radius: 40px;
+  min-height: var(--control);
+  font-weight: 680;
+  box-shadow: none;
+}
+body :is(button, a).primary:hover,
+body #submit:hover,
+body #retry:hover {
+  background: var(--accent-hover);
+  filter: none;
+}
+body :is(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+body :is(input[type="checkbox"], input[type="radio"]) {
+  accent-color: var(--accent);
+}
+body main [role="tab"] {
+  font-weight: 560;
+  color: #494949;
+}
+body main [role="tab"][aria-selected="true"] {
+  color: var(--link);
+  font-weight: 680;
+}
+body dialog {
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 12px 48px #0002;
+}
+body dialog::backdrop {
+  background: #10101066;
+}
+body dialog .row {
+  min-height: 48px;
+}
+body .mod {
+  background: #fff;
+  border: 0;
+  border-bottom: 1px solid #e7e7e7;
+  border-radius: 0;
+  padding-block: 12px;
+  line-height: 1.35;
+}
+body .mod b {
+  font-size: 16px;
+  font-weight: 650;
+}
+body .mod small {
+  font-size: 14px;
+  color: var(--secondary);
+}
+body .mod.m2:not(.finished),
+body #outline [aria-current] {
+  background: #eaf3ff;
+  color: #073d81;
+  border-radius: 6px;
+}
+body #outline [aria-current] span {
+  background: var(--accent);
+  color: white;
+}
+body #outline span {
+  border-radius: 6px;
+}
+body .outline .sub {
+  font-style: normal;
+}
+body .box.tracker {
+  padding-block: 16px;
+}
+body .slide .byline {
+  color: #333;
+}
+body main .controls {
+  background: #292929;
+}
+body .controls button:focus-visible {
+  outline-color: white;
+}
+body main progress::-webkit-progress-value {
+  background: var(--blue);
+}
+body main progress::-moz-progress-bar {
+  background: var(--blue);
+}
+body main .success {
+  color: #11653a;
+}
+body .card.filters {
+  background: white;
+}
+body #results {
+  border-radius: 10px;
+  box-shadow: 0 5px 18px #0002;
+}
+@media (max-width: 1250px) {
+  :root {
+    --sidebar: 200px;
+    --gutter: 22px;
+    --gap: 18px;
+  }
+  body #side button {
+    padding-inline: 8px;
+    gap: 10px;
+  }
+  body header .employee {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  :root {
+    --sidebar: 0px;
+  }
+  body #side {
+    width: 222px;
+  }
+  body header {
+    gap: 12px;
+    padding-inline: 16px;
+  }
+  body header .academy {
+    font-size: 17px;
+  }
+}
+@media (max-width: 920px) {
+  body header .profile {
+    border: none;
+    padding: 0;
+  }
+  body header .profile i,
+  body header .apps {
+    display: none;
+  }
+  body header .academy {
+    max-width: 165px;
+  }
+}
+@media (max-width: 740px) {
+  :root {
+    --header: 112px;
+    --gutter: 16px;
+    --gap: 16px;
+  }
+  body header {
+    padding: 8px 14px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  body header .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  body header .brand svg {
+    width: 26px;
+  }
+  body header .academy {
+    border: none;
+    padding: 0;
+    font-size: 16px;
+    max-width: 145px;
+  }
+  body header form[role="search"] {
+    width: 100%;
+    order: 5;
+  }
+  body header .notice {
+    margin-left: auto;
+  }
+  body main {
+    padding-top: calc(var(--header) + 20px);
+  }
+  body main h1 {
+    font-size: 28px;
+  }
+  body dialog {
+    padding: 20px;
+  }
+  body main :is(.subtitle, .welcome, .lesson > .sub),
+  body main > .sub {
+    font-size: 16px;
+  }
+}
+@media (max-width: 375px) {
+  body header .academy {
+    max-width: 110px;
+    font-size: 14px;
+  }
+  body header {
+    gap: 5px;
+    padding-inline: 9px;
+  }
+}
+/* Shared interaction states, including the catalog and quiz. */
+body :is(button, a, input, select, summary) {
+  transition:
+    background-color 0.12s,
+    border-color 0.12s,
+    color 0.12s,
+    box-shadow 0.12s;
+}
+body main :is(.outline, .filters, .tracker, .details, .history, .journey).card {
+  border: 1px solid var(--border);
+}
+body #cards .item {
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+body #cards .item:is(:hover, :focus-within) {
+  border-color: #aaa;
+  box-shadow: 0 3px 10px #00000012;
+}
+body #cards .info {
+  padding: 16px;
+}
+body #cards .info p {
+  line-height: 1.4;
+  color: #454545;
+}
+body #cards .meta {
+  color: var(--secondary);
+}
+body .filters summary {
+  min-height: 32px;
+}
+body #query,
+body #practice input {
+  min-height: 38px;
+  border-radius: 6px;
+  border: 1px solid #a6a6a6;
+  background: white;
+}
+body #panel [role="tab"],
+body #tabs button {
+  min-height: 42px;
+}
+body #tabs button:hover {
+  background: #eee;
+}
+body #quiz label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.45;
+  font-size: 16px;
+  padding: 14px;
+  border: 1px solid #d5d5d5;
+  border-radius: 8px;
+  margin-block: 10px;
+  cursor: pointer;
+}
+body #quiz label:hover {
+  background: #f5f5f5;
+}
+body #quiz label:has(:checked) {
+  border-color: var(--accent);
+  background: #edf5ff;
+}
+body #quiz input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  flex: none;
+}
+body #quiz legend {
+  line-height: 1.32;
+  font-size: 20px;
+}
+body #quiz fieldset {
+  min-width: 0;
+}
+body #quiz button {
+  min-height: 40px;
+}
+body .mod:hover,
+body dialog .row:hover,
+body #results .row:hover {
+  background: #f1f1f1;
+}
+body main .hero .primary,
+body main .banner .primary {
+  font-size: 16px;
+}
+body .mod.finished {
+  color: var(--text);
+}
+body .mod.finished .node i {
+  width: 12px;
+  height: 12px;
+}
+body .mod.m3.nextModule {
+  background: #eaf3ff;
+  border-radius: 6px;
+}
+body .mod.nextModule .node {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: inset 0 0 0 3px white;
+}
+body .tracker button i {
+  width: 16px;
+  height: 16px;
+}
+body .player .controls {
+  gap: 10px;
+}
+body .player .controls :is(button, label) {
+  height: 36px;
+  min-width: 36px;
+}
+body .player .controls i {
+  width: 18px;
+  height: 18px;
+}
+body .player .controls input {
+  accent-color: #69a8ff;
+}
+body .feedback .better i {
+  mask: none;
+}
+body #side nav button small {
+  line-height: 1.3;
+}
+body .heading button[aria-label="Close"] {
+  min-width: 32px;
+  min-height: 32px;
+}
+body .heading button[aria-label="Close"]:hover {
+  background: #eee;
+  border-radius: 6px;
+}
+@media (max-width: 540px) {
+  body .player .controls {
+    gap: 3px;
+    padding-inline: 8px;
+  }
+  body .player .controls :is(button, label) {
+    min-width: 30px;
+  }
+  body .player .controls #time {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

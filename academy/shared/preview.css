@@ -1,0 +1,61 @@
+:root {
+  --gap: 24px;
+  --radius: 16px;
+  --shadow: 0 3px 9px #1f23400a;
+}
+body {
+  background: #f8f9fb;
+  color: #161619;
+}
+header {
+  box-shadow: 0 2px 12px #131b3705;
+}
+header input[type="search"] {
+  background: white;
+  border-color: #c4c6ce;
+}
+.profile {
+  border: 0;
+  padding: 0;
+}
+.avatar,
+.photo {
+  background: url(../assets/art/picks.png) 100% 35%/402% auto no-repeat;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.apps {
+  font-size: 22px;
+}
+.notice sup {
+  height: 13px;
+  width: 13px;
+  color: transparent;
+  top: 0;
+}
+aside {
+  padding: 28px 9px 16px;
+  background: linear-gradient(155deg, white, #f8f8fc);
+}
+aside nav button {
+  font-size: 17px;
+  padding: 13px 14px;
+  gap: 14px;
+  margin-bottom: 5px;
+}
+aside nav button[aria-current] {
+  color: #c41000;
+  background: linear-gradient(90deg, #ffe0dd, #fce7e9);
+  box-shadow: inset 4px 0 var(--red);
+  font-weight: 650;
+}
+nav button:last-child {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 22px;
+  border-radius: 0;
+}
+@media(max-width:970px){.apps{font-size:17px}}@media(max-width:740px){.apps{display:none}}

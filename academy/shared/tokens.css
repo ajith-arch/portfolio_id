@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url(../assets/fonts/source.ttf) format("truetype");
+  font-weight: 200 900;
+  font-display: swap;
+}
+:root {
+  --red: #eb1000;
+  --blue: #1473e6;
+  --link: #075db8;
+  --success: #08763a;
+  --text: #1c1c20;
+  --secondary: #50535c;
+  --border: #e1e3e9;
+  --track: #e1e4eb;
+  --surface: white;
+  --canvas: #f8f9fb;
+  --radius: 12px;
+  --pill: 40px;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --gap: 18px;
+  --sidebar: 220px;
+  --header: 72px;
+  --shadow: 0 2px 5px #18233908;
+}

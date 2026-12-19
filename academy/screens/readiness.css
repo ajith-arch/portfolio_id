@@ -1,0 +1,315 @@
+.banner {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  padding: 24px 4% 31px;
+  margin: 16px 0 var(--gap);
+  background:
+    linear-gradient(90deg, transparent 22%, #fff6 41%, transparent 66%),
+    linear-gradient(#ff9fd6, #ffe9e7);
+  isolation: isolate;
+  color: #18151d;
+}
+.banner:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 4%;
+  background: url(../assets/art/hero.png) center 22%/100% auto no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #000 33%);
+  z-index: -1;
+}
+.banner strong {
+  font-size: 15px;
+}
+.banner h2 {
+  font-size: clamp(26px, 2.3vw, 38px);
+  letter-spacing: -0.7px;
+  line-height: 1.09;
+  margin: 9px 0 32px;
+}
+.benefits,
+.benefits span,
+.details > div,
+.history,
+.prep,
+.prep p {
+  display: flex;
+  align-items: center;
+}
+.benefits span {
+  gap: 12px;
+  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.25;
+  padding: 0 2.2vw;
+}
+.benefits span:first-child {
+  padding-left: 0;
+}
+.benefits span + span {
+  border-left: 1px solid #aa9aa9;
+}
+.benefits i {
+  color: var(--red);
+  font-size: 26px;
+}
+.panels {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: var(--gap);
+}
+.details,
+.journey {
+  display: flex;
+  flex-direction: column;
+}
+.details > div {
+  flex: 1;
+  gap: 24px;
+  padding: 12px 8px;
+  color: #383c4b;
+  font-size: 15px;
+  line-height: 1.22;
+}
+.details h2 {
+  margin-bottom: 9px;
+}
+.details > div + div {
+  border-top: 1px solid var(--border);
+}
+.details i {
+  font-size: 22px;
+}
+.details b {
+  display: block;
+  color: var(--text);
+  font-size: 17px;
+  margin-bottom: 2px;
+}
+#start {
+  align-self: center;
+  width: 82%;
+  color: white;
+  font-size: 17px;
+  margin-top: 12px;
+  text-decoration: none;
+}
+#start i {
+  font-size: 16px;
+}
+#journey {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 24px 0 32px;
+}
+#journey button {
+  position: relative;
+  flex-direction: column;
+  justify-content: start;
+  gap: 3px;
+  line-height: 1.2;
+}
+#journey button + button:before {
+  content: "";
+  position: absolute;
+  top: 19px;
+  right: 50%;
+  width: 100%;
+  height: 2px;
+  background: #b6bac4;
+}
+#journey em {
+  background: var(--blue);
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  z-index: 1;
+  margin-bottom: 6px;
+}
+#journey button:disabled {
+  cursor: default;
+  color: var(--text);
+}
+#journey :disabled em {
+  background: white;
+  color: #797c89;
+  border: 2px solid #a2a6b0;
+}
+#journey small,
+.history p {
+  font-size: 14px;
+  color: #454959;
+}
+.prep {
+  flex: 1;
+  background: linear-gradient(110deg, #e6efff, #eaf1ff);
+  border-radius: 10px;
+  padding: 16px 3%;
+  gap: 5%;
+}
+.prep svg {
+  width: 29%;
+  max-height: 160px;
+}
+.prep p {
+  gap: 12px;
+  margin-top: 11px;
+  font-size: 17px;
+}
+.prep i {
+  background: var(--blue);
+  mask: none;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+}
+.prep i:after {
+  content: "";
+  width: 80%;
+  height: 80%;
+  background: white;
+  mask: var(--icon) center/contain no-repeat;
+}
+.history {
+  margin-top: var(--gap);
+  padding: 16px 22px;
+  gap: 20px;
+}
+.history > i {
+  font-size: 27px;
+  color: #7430db;
+}
+.history h2 {
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+#quiz fieldset {
+  padding: 0;
+  border: 0;
+  margin: 16px 0;
+}
+#quiz legend {
+  font-weight: 650;
+  font-size: 19px;
+}
+#quiz label {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+#quiz label:has(:checked) {
+  border-color: var(--blue);
+  background: #eef5ff;
+}
+#quiz input {
+  accent-color: var(--blue);
+}
+#quiz button + button {
+  margin-left: 18px;
+}
+@media (max-width: 1250px) {
+  .benefits span {
+    padding-inline: 14px;
+  }
+  .glass {
+    display: none;
+  }
+  .details > div {
+    gap: 14px;
+  }
+  .prep p {
+    font-size: 16px;
+  }
+  .banner:before {
+    background-size: cover;
+  }
+}
+@media (max-width: 930px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+  .banner:before {
+    background-position: 65% top;
+  }
+  .benefits span {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .history {
+    flex-wrap: wrap;
+  }
+  .history button {
+    margin: 0;
+  }
+}
+@media (max-width: 740px) {
+  h1 {
+    font-size: 29px;
+  }
+  .subtitle {
+    font-size: 17px;
+  }
+  .banner:before {
+    background-position: 72% top;
+    mask-image: linear-gradient(90deg, transparent 35%, black 87%);
+  }
+  .banner h2 {
+    width: 62%;
+    font-size: 22px;
+  }
+  .benefits {
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+  }
+  .benefits span + span {
+    border: none;
+    padding: 0;
+  }
+  .benefits i {
+    font-size: 20px;
+  }
+  .prep svg {
+    display: none;
+  }
+  .prep {
+    padding: 18px;
+  }
+  #journey {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  #journey button {
+    display: grid;
+    text-align: left;
+    grid-template-columns: 44px 1fr;
+    column-gap: 12px;
+  }
+  #journey em {
+    grid-row: span 2;
+    margin: 0;
+  }
+  #journey button + button:before {
+    display: none;
+  }
+  .history > i {
+    display: none;
+  }
+  .history button {
+    width: 100%;
+  }
+  .details #start {
+    width: 100%;
+  }
+  .banner strong {
+    font-size: 12px;
+  }
+}

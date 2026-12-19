@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Competency &amp; Certification Center | Adobe Enterprise AI Enablement
+      Academy
+    </title>
+    <link rel="stylesheet" href="shared/tokens.css" />
+    <link rel="stylesheet" href="shared/system.css" />
+    <link rel="stylesheet" href="shared/learning.css" />
+    <link rel="stylesheet" href="screens/certifications.css" />
+    <script defer src="shared/data.js?v=27"></script>
+    <script defer src="shared/catalog.js?v=27"></script>
+    <script defer src="shared/store.js?v=27"></script>
+    <script defer src="shared/components.js?v=27"></script>
+    <script defer src="shared/navigation.js?v=27"></script>
+    <script defer src="shared/academy.js?v=27"></script>
+    <script defer src="screens/certifications.js?v=27"></script>
+    <link rel="stylesheet" href="shared/spectrum.css?v=1">
+    <script defer src="shared/spectrum.js?v=27"></script>
+  </head>
+  <body>
+    <a class="skip" href="#center">Skip to competencies</a>
+    <main id="center" tabindex="-1">
+      <a class="back" href="pathway.html" data-icon="chevron-left"
+        >Back to Learning Pathway</a
+      >
+      <h1>Competency &amp; Certification Center</h1>
+      <p class="subtitle">
+        Track your verified skills, earned credentials, and next development
+        opportunities.
+      </p>
+      <div class="top">
+        <section class="hero">
+          <h2>Your AI Skills &amp; Credentials</h2>
+          <p id="intro"></p>
+          <div id="facts"></div>
+          <div class="glass" aria-hidden="true" data-icon="badge-check"></div>
+          <div class="actions">
+            <a class="primary" href="pathway.html"
+              >View Learning Pathway <span data-icon="arrow-right"></span></a
+            ><a href="readiness.html">Retake Assessment</a>
+          </div>
+        </section>
+        <section class="card tracker">
+          <h2>Certification Progress</h2>
+          <div id="summary"></div>
+        </section>
+      </div>
+      <div
+        role="tablist"
+        aria-label="Credential center sections"
+        id="tabs"
+      ></div>
+      <div role="tabpanel" id="panel"></div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+main{padding:calc(var(--header) + 24px) 36px 44px}
+.back{font-size:17px}
+h1{font-size:36px;margin:12px 0 6px}
+.subtitle{font-style:italic;color:#454955}
+.banner{padding:42px 40px;margin:26px 0 24px;background:linear-gradient(125deg,#ffade1,#ffe3dd)}
+.banner:before{background-position:center 25%;inset:0}
+.banner h2{font-size:clamp(32px,2.8vw,46px);margin:16px 0 42px;line-height:1.12;letter-spacing:-1px}
+.banner strong{font-size:15px;letter-spacing:1px}
+.benefits span{padding:0 24px;font-size:17px}
+.glass{left:53%;height:33%}
+.card{padding:26px}
+.card h2{font-size:24px}
+.details>div{padding:18px 4px;font-size:16px;gap:20px;line-height:1.35}
+.details b{font-size:18px}
+.details>div i{color:#343a48}
+#start{margin-top:18px;width:100%;padding-block:13px}
+#journey{margin:36px -8px 40px}
+#journey button{gap:6px;font-size:17px}
+#journey small{font-size:15px;line-height:1.3;padding-inline:4px}
+#journey em{width:48px;height:48px}
+#journey button+button:before{top:23px}
+.prep{padding:24px 4%;gap:6%;border-radius:14px}
+.prep svg{max-height:185px}
+.prep p{font-size:17px;line-height:1.35;margin-top:16px}
+.history{padding:24px 28px}
+.history h2{font-size:21px}
+.history p{font-size:16px}
+.history button{padding:10px 20px;font-size:16px}
+@media(max-width:1180px){.banner:before{background-size:cover}.benefits span{padding-inline:12px;font-size:15px}.panels{grid-template-columns:37% 1fr}main{padding-inline:20px}}
+@media(max-width:940px){.panels{grid-template-columns:1fr}.banner{padding:26px}.benefits span{font-size:14px;gap:5px}}
+@media(max-width:740px){main{padding:calc(var(--header) + 18px) 14px 32px}h1{font-size:29px}.banner{padding:20px}.banner:before{background-position:72% top;mask-image:linear-gradient(90deg,transparent 38%,black 93%)}.banner h2{font-size:22px;margin:12px 0 22px}.banner strong{font-size:12px}.card{padding:18px}.card h2{font-size:21px}#journey{margin:22px 0}.benefits span{padding:0}.prep{padding:18px}.prep p{font-size:16px}.history button{font-size:15px}#journey button{grid-template-columns:54px 1fr}}

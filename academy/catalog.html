@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning Catalog | Adobe Enterprise AI Enablement Academy</title>
+    <link rel="stylesheet" href="shared/tokens.css" />
+    <link rel="stylesheet" href="shared/system.css" />
+    <link rel="stylesheet" href="shared/learning.css" />
+    <link rel="stylesheet" href="screens/catalog.css" />
+    <script defer src="shared/data.js?v=27"></script>
+    <script defer src="shared/catalog.js?v=27"></script>
+    <script defer src="shared/store.js?v=27"></script>
+    <script defer src="shared/components.js?v=27"></script>
+    <script defer src="shared/navigation.js?v=27"></script>
+    <script defer src="shared/academy.js?v=27"></script>
+    <script defer src="screens/catalog.js?v=27"></script>
+    <link rel="stylesheet" href="shared/spectrum.css?v=1">
+    <script defer src="shared/spectrum.js?v=27"></script>
+  </head>
+  <body>
+    <a class="skip" href="#catalog">Skip to catalog</a>
+    <main id="catalog" tabindex="-1">
+      <a class="back" href="pathway.html" data-icon="chevron-left"
+        >Back to Learning Pathway</a
+      >
+      <h1>Learning Catalog</h1>
+      <p class="subtitle">
+        Explore Adobe’s AI learning experiences to build, apply, and master the
+        skills you need.
+      </p>
+      <section class="banner">
+        <div>
+          <strong>EXPLORE. LEARN. CREATE.</strong>
+          <h2>Build real-world AI skills<br />with Adobe.</h2>
+          <button data-action="find" class="primary link">
+            Find the right course
+          </button>
+        </div>
+        <div class="features">
+          <span data-icon="box">Role-based<br />learning</span
+          ><span data-icon="layers">Hands-on<br />practice</span
+          ><span data-icon="award">Skill<br />credentials</span>
+        </div>
+      </section>
+      <div class="layout">
+        <section class="card filters">
+          <div class="heading">
+            <h2>Filter Courses</h2>
+            <button data-action="clear">Clear All</button>
+          </div>
+          <label for="query">Search in Catalog</label>
+          <div class="searchbox" data-icon="search">
+            <input
+              id="query"
+              type="search"
+              placeholder="Search courses…"
+              autocomplete="off"
+            />
+          </div>
+          <div id="groups"></div>
+          <label class="saved"
+            ><input type="checkbox" id="saved" /> Bookmarked only
+            <span id="savedCount"></span
+          ></label>
+        </section>
+        <section class="browse" aria-label="Catalog results">
+          <div class="toolbar">
+            <div id="types" role="group" aria-label="Content type"></div>
+            <label
+              >Sort by:
+              <select id="sort">
+                <option value="rank">Most Relevant</option>
+                <option value="name">Title A–Z</option>
+                <option value="short">Shortest First</option>
+                <option value="long">Longest First</option>
+              </select></label
+            >
+            <div class="views">
+              <button
+                data-action="grid"
+                data-icon="grid-2x2"
+                aria-label="Grid view"
+                aria-pressed="true"
+              ></button
+              ><button
+                data-action="list"
+                data-icon="list"
+                aria-label="List view"
+                aria-pressed="false"
+              ></button>
+            </div>
+          </div>
+          <div id="count" role="status"></div>
+          <div id="cards"></div>
+          <div id="pages" role="group" aria-label="Catalog pages"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

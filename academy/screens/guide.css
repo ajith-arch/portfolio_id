@@ -1,0 +1,432 @@
+.guideTools,
+.sheetGuide {
+  max-width: 1080px;
+  margin: auto;
+}
+.guideTools,
+.guideTools a,
+.sheetGuide h2,
+.tiles h3,
+.checks label,
+.count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.guideTools {
+  justify-content: flex-end;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.guideTools a,
+.count button {
+  text-decoration: none;
+  color: var(--link);
+  font-weight: 650;
+}
+.guideTools a:first-child {
+  margin-right: auto;
+  gap: 6px;
+}
+.guideTools a:first-child:hover,
+.count button:hover {
+  text-decoration: underline;
+}
+.guideTools a.primary,
+#print {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  height: 42px;
+  padding: 8px 18px;
+}
+#print {
+  border: 1px solid #777;
+  border-radius: 30px;
+  font-weight: 600;
+}
+.sheetGuide {
+  font-size: 18px;
+  line-height: 1.4;
+  padding: clamp(22px, 3vw, 48px);
+  background: #fff;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  color: #19191e;
+}
+.paperLogo {
+  display: none;
+}
+.mast {
+  border-left: 9px solid var(--red);
+  padding-left: 20px;
+}
+body main .mast h1 {
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.06;
+  letter-spacing: -1.4px;
+  font-weight: 760;
+  margin: 0 0 6px;
+}
+.mast p {
+  font-size: 1.25em;
+  font-weight: 560;
+}
+.introGuide {
+  margin-top: 14px;
+  color: #424247;
+}
+.sheetGuide h2 {
+  margin: 34px 0 17px;
+  font-size: 1.54em;
+  line-height: 1.16;
+  letter-spacing: -0.45px;
+}
+.sheetGuide h2 span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-size: 0.84em;
+  width: 2.4em;
+  height: 1.52em;
+  padding-right: 0.3em;
+  background: var(--red);
+  clip-path: polygon(0 0, 100% 0, 77% 100%, 0 100%);
+  color: #fff;
+}
+.sheetGuide h2:after {
+  content: "";
+  height: 2px;
+  background: var(--red);
+  flex: 1;
+  margin-left: 5px;
+}
+.tiles,
+.exampleGuide {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.tiles li,
+.exampleGuide > div {
+  border-radius: 9px;
+  padding: 18px;
+  background: #edf5fc;
+  position: relative;
+}
+.tiles h3 {
+  font-size: 1.18em;
+  line-height: 1.18;
+  margin-bottom: 10px;
+}
+.tiles i {
+  color: #0757a5;
+}
+.parts li:first-child {
+  background: #fcebea;
+}
+.parts li:nth-child(3) {
+  background: #fff3db;
+}
+.parts li:is(:first-child, :nth-child(3)) i {
+  color: #c82114;
+}
+.exampleGuide {
+  grid-template-columns: minmax(290px, 1fr) 1.95fr;
+  gap: 16px;
+}
+.exampleGuide > div {
+  background: #f4f4f5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 22px;
+}
+.exampleGuide h3 {
+  text-transform: uppercase;
+  font-size: 0.88em;
+  color: #074b92;
+  letter-spacing: 0.07em;
+}
+.exampleGuide blockquote {
+  font-size: 1.1em;
+  font-style: italic;
+  line-height: 1.35;
+  margin: 12px 0 18px;
+}
+.exampleGuide p {
+  border-top: 1px solid #bbb;
+  padding-top: 15px;
+}
+.exampleGuide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% center;
+  border-radius: 9px;
+}
+.steps {
+  gap: 32px;
+  font-size: 0.9em;
+}
+.steps li {
+  padding: 16px;
+}
+.steps h3 {
+  font-size: 1.1em;
+  gap: 8px;
+}
+.steps li + li:before {
+  content: "";
+  position: absolute;
+  top: 45%;
+  left: -26px;
+  width: 20px;
+  height: 20px;
+  background: #0757a5;
+  mask: url(../assets/icons/arrow-right.svg) center/contain no-repeat;
+}
+.sheetGuide table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  overflow: hidden;
+  width: 100%;
+  text-align: left;
+  margin-top: 20px;
+  font-size: 0.95em;
+}
+.sheetGuide :is(th, td) {
+  padding: 9px 16px;
+}
+.sheetGuide thead {
+  background: #303033;
+  color: white;
+}
+.sheetGuide tbody th {
+  width: 40%;
+  font-weight: 650;
+}
+.sheetGuide tbody tr + tr > * {
+  border-top: 1px solid #ddd;
+}
+.sheetGuide tr > * + * {
+  border-left: 1px solid #ddd;
+}
+.checks label {
+  padding: 6px 0;
+  cursor: pointer;
+  align-items: start;
+}
+.checks input {
+  flex: none;
+  width: 19px;
+  height: 19px;
+  margin: 3px 0 0;
+}
+.count {
+  justify-content: space-between;
+  font-size: 16px;
+  margin-top: 12px;
+}
+.count button:disabled {
+  color: #686868;
+  cursor: default;
+}
+.sheetGuide footer {
+  text-align: left;
+  font-size: 0.88em;
+  color: #444;
+  font-style: italic;
+  border-top: 2px solid var(--red);
+  margin-top: 24px;
+  padding: 14px 0 0;
+}
+@media screen and (max-width: 1200px) {
+  .tiles {
+    grid-template-columns: 1fr 1fr;
+  }
+  .steps {
+    gap: 14px;
+  }
+  .steps li + li:before {
+    display: none;
+  }
+  .sheetGuide {
+    font-size: 17px;
+  }
+}
+@media screen and (max-width: 740px) {
+  .guideTools a:first-child {
+    width: 100%;
+  }
+  .exampleGuide {
+    grid-template-columns: 1fr;
+  }
+  .sheetGuide {
+    padding: 18px;
+    font-size: 16px;
+  }
+  .sheetGuide h2 {
+    font-size: 21px;
+    gap: 8px;
+  }
+  .tiles {
+    gap: 9px;
+  }
+  .tiles li {
+    padding: 12px;
+  }
+  .tiles h3 {
+    font-size: 17px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .mast p {
+    font-size: 18px;
+  }
+  .sheetGuide :is(th, td) {
+    padding: 8px;
+  }
+  .sheetGuide h2:after {
+    display: none;
+  }
+  .mast {
+    padding-left: 12px;
+    border-width: 6px;
+  }
+}
+@media screen and (max-width: 400px) {
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+  .tiles h3 {
+    margin-bottom: 4px;
+  }
+}
+@page {
+  size: A4;
+  margin: 9mm;
+}
+@media print {
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  body {
+    background: white;
+  }
+  header,
+  #side,
+  .skip,
+  .guideTools,
+  .count,
+  #storage-status,
+  dialog {
+    display: none !important;
+  }
+  body main {
+    margin: 0;
+    padding: 0;
+  }
+  .sheetGuide {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    font-size: 15px;
+    line-height: 1.24;
+  }
+  .paperLogo {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+  .paperLogo svg {
+    color: var(--red);
+    margin-right: 14px;
+  }
+  .paperLogo strong {
+    padding-left: 14px;
+    border-left: 1px solid;
+  }
+  body main .mast h1 {
+    font-size: 44px;
+    margin-bottom: 3px;
+  }
+  .introGuide {
+    margin-top: 10px;
+  }
+  .sheetGuide h2 {
+    margin: 19px 0 12px;
+    font-size: 22px;
+  }
+  .tiles {
+    gap: 8px;
+  }
+  .tiles li {
+    padding: 12px;
+  }
+  .tiles h3 {
+    gap: 7px;
+    margin-bottom: 6px;
+  }
+  .exampleGuide {
+    grid-template-columns: 1fr 1.86fr;
+    gap: 9px;
+  }
+  .exampleGuide > div {
+    padding: 14px;
+  }
+  .exampleGuide img {
+    height: 100%;
+    max-height: 210px;
+  }
+  .exampleGuide blockquote {
+    margin: 9px 0 12px;
+    font-size: 16px;
+  }
+  .exampleGuide p {
+    padding-top: 10px;
+  }
+  .steps {
+    gap: 24px;
+  }
+  .steps li {
+    padding: 10px;
+  }
+  .steps li + li:before {
+    left: -20px;
+    width: 16px;
+  }
+  .sheetGuide table {
+    margin-top: 14px;
+  }
+  .sheetGuide :is(td, th) {
+    padding: 5px 12px;
+  }
+  .checks label {
+    padding: 3px 0;
+  }
+  .checks input {
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+  }
+  .sheetGuide footer {
+    margin-top: 14px;
+    padding-top: 10px;
+  }
+}
+@media print {
+  .sheetGuide {
+    zoom: 0.92;
+  }
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course Overview | Adobe Enterprise AI Enablement Academy</title>
+    <link rel="stylesheet" href="shared/tokens.css" />
+    <link rel="stylesheet" href="shared/system.css" />
+    <link rel="stylesheet" href="shared/learning.css" />
+    <link rel="stylesheet" href="screens/course.css" />
+    <script defer src="shared/data.js?v=27"></script>
+    <script defer src="shared/catalog.js?v=27"></script>
+    <script defer src="shared/store.js?v=27"></script>
+    <script defer src="shared/components.js?v=27"></script>
+    <script defer src="shared/navigation.js?v=27"></script>
+    <script defer src="shared/academy.js?v=27"></script>
+    <script defer src="screens/course.js?v=27"></script>
+    <link rel="stylesheet" href="shared/spectrum.css?v=1">
+    <script defer src="shared/spectrum.js?v=27"></script>
+  </head>
+  <body>
+    <a class="skip" href="#course">Skip to course</a>
+    <main id="course" tabindex="-1">
+      <a href="catalog.html" class="back" data-icon="chevron-left"
+        >Back to Learning Catalog</a
+      >
+      <h1>Course Overview</h1>
+      <p class="subtitle">
+        This course helps creative professionals create, iterate, and enhance
+        content using Adobe Firefly.
+      </p>
+      <div class="intro">
+        <section class="hero">
+          <strong>COURSE</strong>
+          <h2></h2>
+          <p>
+            Create, iterate, and enhance content using Adobe Firefly in your
+            creative workflow.
+          </p>
+          <div id="meta"></div>
+          <div id="meter"></div>
+          <div class="actions">
+            <button class="primary" data-action="resume"></button
+            ><button
+              class="outline"
+              data-icon="bookmark"
+              data-action="tab:resources"
+            >
+              View Resources
+            </button>
+          </div>
+          <span class="fi" aria-hidden="true">Fi</span>
+        </section>
+        <section class="card tracker">
+          <h2>Course Progress</h2>
+          <div id="stats"></div>
+        </section>
+      </div>
+      <div role="tablist" aria-label="Course sections" id="tabs"></div>
+      <div class="columns">
+        <div class="card" role="tabpanel" id="panel"></div>
+        <div class="rail">
+          <section class="card">
+            <h2>What you’ll learn</h2>
+            <ul id="goals"></ul>
+          </section>
+          <section class="card">
+            <h2>Skills you’ll build</h2>
+            <div id="skills"></div>
+          </section>
+          <button
+            class="card credit"
+            data-action="tab:assessment"
+            data-icon="badge-check"
+          >
+            <span
+              ><b>Assessment &amp; Certification</b
+              ><span id="requirements"></span
+            ></span>
+          </button>
+          <section class="card related">
+            <div data-icon="folder">
+              <div>
+                <h2>Related Resources</h2>
+                <p>
+                  Supplement your learning with templates, guides, and examples.
+                </p>
+              </div>
+            </div>
+            <div id="links"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
